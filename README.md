@@ -9,7 +9,7 @@ This book follows Turkish history from the Orkhon inscriptions to contemporary T
 ### Read the book
 
 - [Download the EPUB](https://raw.githubusercontent.com/sbr-hkyr/turkish-history-and-culture/main/The-Second-Glass.epub) for reflowable text and chapter navigation.
-- [Download the Word document](https://raw.githubusercontent.com/sbr-hkyr/turkish-history-and-culture/main/The-Second-Glass.docx) for an editable edition. The Microsoft Word proof ran to 158 pages.
+- [Download the Word document](https://raw.githubusercontent.com/sbr-hkyr/turkish-history-and-culture/main/The-Second-Glass.docx) for an editable edition. The illustrated Microsoft Word proof ran to 170 pages.
 - [Read the manuscript on GitHub](Manuscript.md) with linked source notes.
 
 ### Contents
@@ -26,6 +26,8 @@ This book follows Turkish history from the Orkhon inscriptions to contemporary T
 10. Lives in motion
 
 A 92-entry phrasebook, chronology, historical geography guide and 200 linked source notes follow the ten parts.
+
+The Word and EPUB editions include 15 photographs from Wikimedia Commons. The captions link to the original file records and identify each photographer and licence. The turquoise borders feature an eight-pointed star inspired by Seljuk ornament. In the reflowable EPUB, these borders appear at section openings and endings.
 
 ### About this edition
 
